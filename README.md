@@ -281,7 +281,7 @@ def show_ui():
 show_ui()
 ```
 ### Comparison Effectivity
-Between each other method for Renaming Static Mesh in Unreal.
+Between each other method for Renaming in Unreal.
 <img width="1318" height="762" alt="image" src="https://github.com/user-attachments/assets/894f48e6-bc50-4bd9-b3b4-a313b13399dd" />
 
 
